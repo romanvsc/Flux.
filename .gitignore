@@ -1,0 +1,9 @@
+node_modules/
+dist/
+graphify-out/
+.test/
+.tools/
+*.log
+.env*
+*.lnk
+faf04d6384c8888fa268bd04bf73aa20.jpg
